@@ -12,7 +12,7 @@ This implements a server that abstracts the various HTTP protocols into a single
   - ListenerHTTPS: Sets up and handles HTTPS requests using the http2 module (with http1.1 support).
 - **Router**: The main server instance. Handles route matching and sets up a state object for each request. It also instantiates subsystems.
   - **AuthState** (subsystem): Contains all authentication logic and is called at various points in the request process. It may throw to abort the request.
-- **StateObject**: Contains everything routes have access to, including a database connection for the route to use. Subsystems may create their own state classes which take the StateObject as a constructor argument.  
+- **StateObject**: Contains everything routes have access to, including a database connection. Subsystems may create their own state classes which take the StateObject as a constructor argument.  
 
 ## Thoughts on routing
 
