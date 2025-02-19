@@ -16,7 +16,7 @@ The features here should cover all of the core requirements.
 - Multiple sessions editing the same wiki supported *by the server*, with mechanisms to prevent editing the same tiddler.
 - Sharing with other users via invite links. 
 
-### Phase 2 is to add all the other nice to have features
+### Phase 2 is to add all the other important features
 
 - [Full integration with popular auth solutions.](https://github.com/TiddlyWiki/MultiWikiServer/issues/1)
 - [Full Identity & Access Management support.](https://github.com/TiddlyWiki/MultiWikiServer/wiki/User-Management-3)
