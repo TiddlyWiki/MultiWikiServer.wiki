@@ -22,6 +22,6 @@ So please, **don't use arguments that change position**. If you need to make it 
 
 I do know the pain of writing `something("value", undefined, undefined, undefined, () => {})`. But that is still so much easier than amount of type-shenanigans that floating arguments require. And most of the time, having a single object argument with a bunch of optional properties is the best solution.
 
-### Random stuff
+### Random stuff about JavaScript in general.
 
 ![image](https://github.com/user-attachments/assets/33e061f9-aee5-4ece-bd45-93d819c91529) (this is real)
