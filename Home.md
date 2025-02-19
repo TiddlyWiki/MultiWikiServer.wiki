@@ -13,7 +13,7 @@ The features here should cover all of the core requirements.
   - Possible integration of various tiddler namespace behaviors, like private `User:{username}` tiddlers.
 - The concept of multiple users fully supported. Auth state has a userID property.
 - Auth with username and password by default, but allowing custom integrations to be built that use third-party auth libraries or services. Several of us already have different ideas in mind, and we need to build all the required mechanisms in phase 1 in order to make sure we're properly supporting them, even if we don't actually support the third-party integrations themselves until phase 2. 
-- Multiple sessions editing the same wiki supported *by the server*, with mechanisms to prevent editing the same tiddler.
+- Multiple sessions editing the same wiki supported *by the server*, with revision mechanisms to prevent overwriting edits with an old version. 
 - Sharing with other users via invite links. 
 
 ### Phase 2 is to add all the other important features
