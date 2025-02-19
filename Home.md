@@ -6,7 +6,7 @@ Welcome to the MultiWikiServer wiki!
 
 The features here should cover all of the core requirements.
 
-- Database fully async and concurrent with row locking.
+- Database fully async and concurrent with transactions and row locking.
 - Recipes and bags fully supported.
   - Support for both server-wide (wiki-like) and per-user (doc-like) recipes.
   - Shadow bags to hold each user's drafts and customizations for server-wide or shared recipes.
