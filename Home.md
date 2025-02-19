@@ -7,17 +7,20 @@ Welcome to the MultiWikiServer wiki!
 The features here should cover all of the core requirements.
 
 - Database fully async and concurrent with row locking.
-- The concept of multiple users fully supported (auth state will have a userID property).
-- Auth with custom integrations, username and password by default.
-- Recipes and bags working as intended.
+- Recipes and bags fully supported.
+  - Support for both server-wide (wiki-like) and per-user (doc-like) recipes.
+  - Shadow bags to hold each user's drafts and customizations for server-wide or shared recipes.
+  - Possible integration of various tiddler namespace behaviors, like private `User:{username}` tiddlers.
+- The concept of multiple users fully supported. Auth state has a userID property.
+- Auth with username and password by default, but allowing custom integrations to be built that use third-party auth libraries or services. Several of us already have different ideas in mind, and we need to build all the required mechanisms in phase 1 in order to make sure we're properly supporting them, even if we don't actually support the third-party integrations themselves until phase 2. 
 - Multiple sessions editing the same wiki supported *by the server*, with mechanisms to prevent editing the same tiddler.
 - Sharing with other users via invite links. 
 
 ### Phase 2 is to add all the other nice to have features
 
+- [Full integration with popular auth solutions.](https://github.com/TiddlyWiki/MultiWikiServer/issues/1)
 - [Full Identity & Access Management support.](https://github.com/TiddlyWiki/MultiWikiServer/wiki/User-Management-3)
 - Collaborative editing sessions.
-- 
 
 ## How the server classes work together
 
