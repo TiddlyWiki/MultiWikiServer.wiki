@@ -21,3 +21,7 @@ Typescript has no concept of arguments that are a specific number of places from
 So please, **don't use arguments that change position**. If you need to make it optional, either put it at the end, or allow undefined for the type. **Please don't use overloads to try to support the same argument at three positions.** It makes keeping the function body properly typed with the arguments so much more difficult and time-consuming than it otherwise needs to be. It only really works when you're writing `d.ts` files for JavaScript. Typescript code REALLY doesn't like it. 
 
 I do know the pain of writing `something("value", undefined, undefined, undefined, () => {})`. But that is still so much easier than amount of type-shenanigans that floating arguments require. And most of the time, having a single object argument with a bunch of optional properties is the best solution.
+
+### Random stuff
+
+![image](https://github.com/user-attachments/assets/33e061f9-aee5-4ece-bd45-93d819c91529) (this is real)
