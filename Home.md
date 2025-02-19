@@ -1,5 +1,24 @@
 Welcome to the MultiWikiServer wiki!
 
+## Phases of development
+
+### Phase 1 is to get a fully working system that can be extended.
+
+The features here should cover all of the core requirements.
+
+- Database fully async and concurrent with row locking.
+- The concept of multiple users fully supported (auth state will have a userID property).
+- Auth with custom integrations, username and password by default.
+- Recipes and bags working as intended.
+- Multiple sessions editing the same wiki supported *by the server*, with mechanisms to prevent editing the same tiddler.
+- Sharing with other users via invite links. 
+
+### Phase 2 is to add all the other nice to have features
+
+- [Full Identity & Access Management support.](https://github.com/TiddlyWiki/MultiWikiServer/wiki/User-Management-3)
+- Collaborative editing sessions.
+- 
+
 ## How the server classes work together
 
 This implements a server that abstracts the various HTTP protocols into a single request state object which it then hands out to the routes.
@@ -31,9 +50,11 @@ Why? Because this is how complicated permissions can get:
   - Handle user registrations and initial setup.
   - Manage sharing and collaboration permissions: [Roles](https://github.com/Arlen22/TW5-MWS/wiki/Roles) (eventually)
 - **Recipes** shows the user their available recipes and lets them create or modify.
-  - Allow the user to manage their own recipes and bags.
-  - Admins can define scoped bags which are added to recipes based on the user's role.
+  - (Phase 1): Users create their own recipes and bags and specify read/write permissions for those recipes and bags.
+  - (Phase 2): Admins can define scoped bags which are added to recipes based on the user's role.
 - **Wikis** contains all the code that runs when accessing the wiki itself.
   - Tiddler saving and loading based on the recipe instructions.
   - Uploads and other third-party integrations requiring server support.
+
+
 
