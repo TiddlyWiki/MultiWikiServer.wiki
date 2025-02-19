@@ -11,6 +11,7 @@ The features here should cover all of the core requirements.
   - Support for both server-wide (wiki-like) and per-user (doc-like) recipes.
   - Shadow bags to hold each user's drafts and customizations for server-wide or shared recipes.
   - Possible integration of various tiddler namespace behaviors, like private `User:{username}` tiddlers.
+  - Option *on the server* for users to propose edits to existing tiddlers, probably by moving a tiddler to a different bag. 
 - The concept of multiple users fully supported. Auth state has a userID property.
 - Auth with username and password by default, but allowing custom integrations to be built that use third-party auth libraries or services. Several of us already have different ideas in mind, and we need to build all the required mechanisms in phase 1 in order to make sure we're properly supporting them, even if we don't actually support the third-party integrations themselves until phase 2. 
 - Multiple sessions editing the same wiki supported *by the server*, with revision mechanisms to prevent overwriting edits with an old version. 
