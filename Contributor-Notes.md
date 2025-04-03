@@ -1,8 +1,4 @@
-Just thought I'd put this here as a sort of Contributor's Guidelines. 
-
-- Most of the time we can work on features in our own forks and then open PRs.
-- Some of the big features will probably get their own branches here. 
-- We can open issues here to keep track of specific features we're working on. 
+Just thought I'd put a few notes here.
 
 ### Thoughts on Typescript
 
