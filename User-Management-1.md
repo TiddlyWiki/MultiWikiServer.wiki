@@ -1,1 +1,0 @@
-Users create their own recipes and bags and specify read/write permissions for those recipes and bags.
